@@ -1,0 +1,60 @@
+{
+  "last_node_id": 1,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "PTSecurityScanner",
+      "pos": [100, 100],
+      "size": [400, 200],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "report",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "json_results",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "total_files",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "low_risk",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "high_risk",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "critical_risk",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PTSecurityScanner"
+      },
+      "widgets_values": [
+        "models/",
+        true
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}
